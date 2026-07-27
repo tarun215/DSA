@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/tarun215/DSA/tree/master/0009-palindrome-number) |
 | [0268-missing-number](https://github.com/tarun215/DSA/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/tarun215/DSA/tree/master/0628-maximum-product-of-three-numbers) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/tarun215/DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 ## Binary Search
 |  |
 | ------- |
