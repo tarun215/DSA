@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/tarun215/DSA/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/tarun215/DSA/tree/master/0268-missing-number) |
 ## Sorting
 |  |
@@ -47,4 +48,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/tarun215/DSA/tree/master/0344-reverse-string) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/tarun215/DSA/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
