@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/tarun215/DSA/tree/master/0001-two-sum) |
+| [0066-plus-one](https://github.com/tarun215/DSA/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/tarun215/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/tarun215/DSA/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tarun215/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/tarun215/DSA/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/tarun215/DSA/tree/master/0066-plus-one) |
 | [0202-happy-number](https://github.com/tarun215/DSA/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/tarun215/DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/tarun215/DSA/tree/master/0268-missing-number) |
