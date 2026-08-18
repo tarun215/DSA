@@ -19,4 +19,16 @@ class Solution {
 
         return ans;
     }
-}
+}   //without extra space but time will be more o(n logn)
+//     class Solution {
+//     public int[] sortedSquares(int[] nums) {
+
+//         for (int i = 0; i < nums.length; i++) {
+//             nums[i] = nums[i] * nums[i];
+//         }
+
+//         Arrays.sort(nums);
+
+//         return nums;
+//     }
+// }
