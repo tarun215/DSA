@@ -1,15 +1,19 @@
 class Solution {
     public int romanToInt(String s) {
         int result = 0;
+        int previous = 0;
 
-        for (int i = 0; i < s.length(); i++) {
+        for (int i = s.length() - 1; i >= 0; i--) {
+
             int current = value(s.charAt(i));
 
-            if (i + 1 < s.length() && current < value(s.charAt(i + 1))) {
+            if (current < previous) {
                 result -= current;
             } else {
                 result += current;
             }
+
+            previous = current;
         }
 
         return result;
@@ -24,7 +28,8 @@ class Solution {
             case 'C': return 100;
             case 'D': return 500;
             case 'M': return 1000;
-            default: return 0;
         }
+
+        return 0;
     }
 }
