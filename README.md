@@ -31,6 +31,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/tarun215/DSA/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/tarun215/DSA/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/tarun215/DSA/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/tarun215/DSA/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/tarun215/DSA/tree/master/0217-contains-duplicate) |
@@ -40,6 +41,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/tarun215/DSA/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/tarun215/DSA/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/tarun215/DSA/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/tarun215/DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/tarun215/DSA/tree/master/0202-happy-number) |
@@ -79,6 +81,7 @@
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/tarun215/DSA/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/tarun215/DSA/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/tarun215/DSA/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/tarun215/DSA/tree/master/0242-valid-anagram) |
