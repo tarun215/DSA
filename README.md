@@ -17,6 +17,7 @@
 | [0217-contains-duplicate](https://github.com/tarun215/DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/tarun215/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/tarun215/DSA/tree/master/0283-move-zeroes) |
+| [0561-array-partition](https://github.com/tarun215/DSA/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/tarun215/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/tarun215/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/tarun215/DSA/tree/master/0704-binary-search) |
@@ -77,6 +78,7 @@
 | [0217-contains-duplicate](https://github.com/tarun215/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/tarun215/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/tarun215/DSA/tree/master/0268-missing-number) |
+| [0561-array-partition](https://github.com/tarun215/DSA/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/tarun215/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/tarun215/DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## String
@@ -125,6 +127,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/tarun215/DSA/tree/master/0561-array-partition) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/tarun215/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 ## Dynamic Programming
 |  |
@@ -153,4 +156,8 @@
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/tarun215/DSA/tree/master/0643-maximum-average-subarray-i) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/tarun215/DSA/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
