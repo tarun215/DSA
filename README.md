@@ -39,6 +39,7 @@
 | [0217-contains-duplicate](https://github.com/tarun215/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/tarun215/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/tarun215/DSA/tree/master/0268-missing-number) |
+| [2351-first-letter-to-appear-twice](https://github.com/tarun215/DSA/tree/master/2351-first-letter-to-appear-twice) |
 ## Math
 |  |
 | ------- |
@@ -71,6 +72,7 @@
 | [0231-power-of-two](https://github.com/tarun215/DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/tarun215/DSA/tree/master/0268-missing-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/tarun215/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [2351-first-letter-to-appear-twice](https://github.com/tarun215/DSA/tree/master/2351-first-letter-to-appear-twice) |
 ## Sorting
 |  |
 | ------- |
@@ -90,6 +92,7 @@
 | [0242-valid-anagram](https://github.com/tarun215/DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/tarun215/DSA/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/tarun215/DSA/tree/master/0392-is-subsequence) |
+| [2351-first-letter-to-appear-twice](https://github.com/tarun215/DSA/tree/master/2351-first-letter-to-appear-twice) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/tarun215/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 ## Stack
 |  |
@@ -143,6 +146,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/tarun215/DSA/tree/master/0169-majority-element) |
+| [2351-first-letter-to-appear-twice](https://github.com/tarun215/DSA/tree/master/2351-first-letter-to-appear-twice) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
