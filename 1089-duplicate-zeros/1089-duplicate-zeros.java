@@ -3,8 +3,8 @@ class Solution {
         int n = arr.length;
         int zeros = 0;
 
-        for (int x : arr) {
-            if (x == 0) zeros++;
+        for (int x =0;x<arr.length;x++) {
+            if (arr[i]== 0) zeros++;
         }
 
         int i = n - 1;
