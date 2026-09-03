@@ -4,7 +4,7 @@ class Solution {
         int zeros = 0;
 
         for (int x =0;x<arr.length;x++) {
-            if (arr[i]== 0) zeros++;
+            if (arr[x]== 0) zeros++;
         }
 
         int i = n - 1;
