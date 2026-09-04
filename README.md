@@ -27,6 +27,7 @@
 | [1089-duplicate-zeros](https://github.com/tarun215/DSA/tree/master/1089-duplicate-zeros) |
 | [1470-shuffle-the-array](https://github.com/tarun215/DSA/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/tarun215/DSA/tree/master/1480-running-sum-of-1d-array) |
+| [1732-find-the-highest-altitude](https://github.com/tarun215/DSA/tree/master/1732-find-the-highest-altitude) |
 | [1920-build-array-from-permutation](https://github.com/tarun215/DSA/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/tarun215/DSA/tree/master/1929-concatenation-of-array) |
 | [3925-concatenate-array-with-reverse](https://github.com/tarun215/DSA/tree/master/3925-concatenate-array-with-reverse) |
@@ -158,6 +159,7 @@
 | ------- |
 | [0724-find-pivot-index](https://github.com/tarun215/DSA/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/tarun215/DSA/tree/master/1480-running-sum-of-1d-array) |
+| [1732-find-the-highest-altitude](https://github.com/tarun215/DSA/tree/master/1732-find-the-highest-altitude) |
 ## Sliding Window
 |  |
 | ------- |
