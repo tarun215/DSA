@@ -64,6 +64,7 @@
 | [0035-search-insert-position](https://github.com/tarun215/DSA/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tarun215/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/tarun215/DSA/tree/master/0268-missing-number) |
+| [0374-guess-number-higher-or-lower](https://github.com/tarun215/DSA/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/tarun215/DSA/tree/master/0704-binary-search) |
 ## Bit Manipulation
 |  |
@@ -168,4 +169,8 @@
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/tarun215/DSA/tree/master/0561-array-partition) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/tarun215/DSA/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
