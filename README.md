@@ -24,6 +24,7 @@
 | [0704-binary-search](https://github.com/tarun215/DSA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/tarun215/DSA/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/tarun215/DSA/tree/master/0867-transpose-matrix) |
+| [0896-monotonic-array](https://github.com/tarun215/DSA/tree/master/0896-monotonic-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/tarun215/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/tarun215/DSA/tree/master/1089-duplicate-zeros) |
 | [1470-shuffle-the-array](https://github.com/tarun215/DSA/tree/master/1470-shuffle-the-array) |
