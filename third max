@@ -25,4 +25,4 @@ class Solution {
 
         return third == Long.MIN_VALUE ? (int) first : (int) third;
     }
-}
+}//
