@@ -178,4 +178,8 @@
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/tarun215/DSA/tree/master/0374-guess-number-higher-or-lower) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/tarun215/DSA/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
