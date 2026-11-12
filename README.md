@@ -30,6 +30,7 @@
 | [1089-duplicate-zeros](https://github.com/tarun215/DSA/tree/master/1089-duplicate-zeros) |
 | [1470-shuffle-the-array](https://github.com/tarun215/DSA/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/tarun215/DSA/tree/master/1480-running-sum-of-1d-array) |
+| [1512-number-of-good-pairs](https://github.com/tarun215/DSA/tree/master/1512-number-of-good-pairs) |
 | [1732-find-the-highest-altitude](https://github.com/tarun215/DSA/tree/master/1732-find-the-highest-altitude) |
 | [1920-build-array-from-permutation](https://github.com/tarun215/DSA/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/tarun215/DSA/tree/master/1929-concatenation-of-array) |
@@ -44,6 +45,7 @@
 | [0217-contains-duplicate](https://github.com/tarun215/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/tarun215/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/tarun215/DSA/tree/master/0268-missing-number) |
+| [1512-number-of-good-pairs](https://github.com/tarun215/DSA/tree/master/1512-number-of-good-pairs) |
 | [2351-first-letter-to-appear-twice](https://github.com/tarun215/DSA/tree/master/2351-first-letter-to-appear-twice) |
 ## Math
 |  |
@@ -60,6 +62,7 @@
 | [0728-self-dividing-numbers](https://github.com/tarun215/DSA/tree/master/0728-self-dividing-numbers) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/tarun215/DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/tarun215/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1512-number-of-good-pairs](https://github.com/tarun215/DSA/tree/master/1512-number-of-good-pairs) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/tarun215/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 ## Binary Search
 |  |
@@ -158,6 +161,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/tarun215/DSA/tree/master/0169-majority-element) |
+| [1512-number-of-good-pairs](https://github.com/tarun215/DSA/tree/master/1512-number-of-good-pairs) |
 | [2351-first-letter-to-appear-twice](https://github.com/tarun215/DSA/tree/master/2351-first-letter-to-appear-twice) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
