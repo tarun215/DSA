@@ -106,6 +106,7 @@
 | [0242-valid-anagram](https://github.com/tarun215/DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/tarun215/DSA/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/tarun215/DSA/tree/master/0392-is-subsequence) |
+| [2315-count-asterisks](https://github.com/tarun215/DSA/tree/master/2315-count-asterisks) |
 | [2351-first-letter-to-appear-twice](https://github.com/tarun215/DSA/tree/master/2351-first-letter-to-appear-twice) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/tarun215/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 ## Stack
