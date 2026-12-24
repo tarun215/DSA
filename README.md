@@ -19,6 +19,7 @@
 | [0238-product-of-array-except-self](https://github.com/tarun215/DSA/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/tarun215/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/tarun215/DSA/tree/master/0283-move-zeroes) |
+| [0485-max-consecutive-ones](https://github.com/tarun215/DSA/tree/master/0485-max-consecutive-ones) |
 | [0561-array-partition](https://github.com/tarun215/DSA/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/tarun215/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/tarun215/DSA/tree/master/0643-maximum-average-subarray-i) |
