@@ -9,6 +9,7 @@
 | [0035-search-insert-position](https://github.com/tarun215/DSA/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/tarun215/DSA/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/tarun215/DSA/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/tarun215/DSA/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/tarun215/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/tarun215/DSA/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/tarun215/DSA/tree/master/0152-maximum-product-subarray) |
@@ -93,6 +94,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/tarun215/DSA/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/tarun215/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/tarun215/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/tarun215/DSA/tree/master/0242-valid-anagram) |
@@ -122,6 +124,7 @@
 | ------- |
 | [0027-remove-element](https://github.com/tarun215/DSA/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/tarun215/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0075-sort-colors](https://github.com/tarun215/DSA/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/tarun215/DSA/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tarun215/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/tarun215/DSA/tree/master/0189-rotate-array) |
@@ -221,4 +224,12 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/tarun215/DSA/tree/master/0069-sqrtx) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/tarun215/DSA/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/tarun215/DSA/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
